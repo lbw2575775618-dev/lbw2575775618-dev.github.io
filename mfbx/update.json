@@ -5,7 +5,7 @@
   "version": "1.7.1",
   "published_at": "2026-12-28T16:46:57+08:00",
   "notes": "适配 Codex workspace-write 和豆包 stream-json，加入 CLI 自检、剪辑历史和新会话重试，增强成片与会话校验。",
-  "url": "mfbx_v1.7.1.exe",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/lbw2575775618-dev/lbw2575775618-dev.github.io/main/mfbx/mfbx_v1.7.1.exe",
   "sha256": "caf14cd5f25941aa796d2c1a70e51285f63bdfa703dde3c4621067542d962517",
   "size": 75507797
 }
