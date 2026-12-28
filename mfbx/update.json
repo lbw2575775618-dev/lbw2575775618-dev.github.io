@@ -2,10 +2,10 @@
   "schema_version": 1,
   "app": "mfbx",
   "name": "美发素材投递箱",
-  "version": "1.7.4",
-  "published_at": "2026-12-28T18:29:55+08:00",
-  "notes": "v1.7.4：修复上传速度显示失真——改为最近 5 秒真实字节进度估算并实时显示已传字节，卡顿会提示等待网络而不是保留旧速度；服务端改为 HTTP/1.1 长连接并关闭 Nagle、合并响应写出，减少每个分片的连接/延迟开销；分片上传改用 XHR 实时进度；电脑端对慢分片写入诊断日志。",
-  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/lbw2575775618-dev/lbw2575775618-dev.github.io/main/mfbx/mfbx_v1.7.4.exe",
-  "sha256": "9a5be8cad6e22f27cd32d4d63d5a54511f5262dc07cf8f1d257826e1189fbd1b",
-  "size": 75631500
+  "version": "1.7.5",
+  "published_at": "2026-12-28T19:45:26+08:00",
+  "notes": "v1.7.5：修复 iPhone 微信分片上传片间等待约 3 分钟（分片响应改为 Connection: close，其他接口仍保持长连接）；AI 剪辑并发上限由 1 提升到 3（同一任务仍串行，管理页显示正在剪辑 N/3）；修复自动更新重启失败（隔离 PyInstaller 环境变量，helper 等待旧进程退出并校验新版本启动）。",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/lbw2575775618-dev/lbw2575775618-dev.github.io/main/mfbx/mfbx_v1.7.5.exe",
+  "sha256": "9c8491545e1b0b01a1e9807f8ed0b34ee0ce61cb81076496fa310e06a7708478",
+  "size": 75637142
 }
