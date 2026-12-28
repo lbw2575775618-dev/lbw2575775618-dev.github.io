@@ -2,10 +2,10 @@
   "schema_version": 1,
   "app": "mfbx",
   "name": "美发素材投递箱",
-  "version": "1.7.5",
-  "published_at": "2026-12-28T19:45:26+08:00",
-  "notes": "v1.7.5：修复 iPhone 微信分片上传片间等待约 3 分钟（分片响应改为 Connection: close，其他接口仍保持长连接）；AI 剪辑并发上限由 1 提升到 3（同一任务仍串行，管理页显示正在剪辑 N/3）；修复自动更新重启失败（隔离 PyInstaller 环境变量，helper 等待旧进程退出并校验新版本启动）。",
-  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/lbw2575775618-dev/lbw2575775618-dev.github.io/main/mfbx/mfbx_v1.7.5.exe",
-  "sha256": "9c8491545e1b0b01a1e9807f8ed0b34ee0ce61cb81076496fa310e06a7708478",
-  "size": 75637142
+  "version": "1.7.6",
+  "published_at": "2026-12-28T20:06:11+08:00",
+  "notes": "v1.7.6：修复技能选择与音乐约束。任务提示词改为真正多行；指定技能会嵌入该技能 SKILL.md 原文与绝对路径，并强制校验结果 skills_used，未调用即判失败；选定背景音乐改为硬性约束（自定义提示词也会追加、优先于选项默认音乐文案），结果必须上报 music_used 与实际使用的同曲目音频文件，缺失/换歌/假路径一律拦截。",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/lbw2575775618-dev/lbw2575775618-dev.github.io/main/mfbx/mfbx_v1.7.6.exe",
+  "sha256": "66198a0fa06355eb42e8a483fdef028c14dca97853fc3b8ec84476d6a864eb35",
+  "size": 75642972
 }
