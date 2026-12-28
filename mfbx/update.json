@@ -2,10 +2,10 @@
   "schema_version": 1,
   "app": "mfbx",
   "name": "美发素材投递箱",
-  "version": "1.7.1",
-  "published_at": "2026-12-28T16:46:57+08:00",
-  "notes": "适配 Codex workspace-write 和豆包 stream-json，加入 CLI 自检、剪辑历史和新会话重试，增强成片与会话校验。",
-  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/lbw2575775618-dev/lbw2575775618-dev.github.io/main/mfbx/mfbx_v1.7.1.exe",
-  "sha256": "caf14cd5f25941aa796d2c1a70e51285f63bdfa703dde3c4621067542d962517",
-  "size": 75507797
+  "version": "1.7.2",
+  "published_at": "2026-12-28T17:22:51+08:00",
+  "notes": "新增 Codex 原生项目和豆包本地 Skill 目录选择、任务绑定、手机端项目授权。更新下载可查看速度、进度、剩余时间和取消。",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/lbw2575775618-dev/lbw2575775618-dev.github.io/main/mfbx/mfbx_v1.7.2.exe",
+  "sha256": "e45a5a1f382de89f0b1d51bd5d818d1f40016dc8d12d28f4823f27c0240dfcfd",
+  "size": 75518404
 }
