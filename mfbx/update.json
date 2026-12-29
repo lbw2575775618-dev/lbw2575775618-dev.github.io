@@ -2,10 +2,10 @@
   "schema_version": 1,
   "app": "mfbx",
   "name": "美发素材投递箱",
-  "version": "1.10.0",
-  "published_at": "2026-12-29T13:39:32+08:00",
-  "notes": "v1.10.0：新增聚合曲库与本地音频模块，支持歌曲筛选、收藏试听、歌单/文件夹导入和智能配乐匹配。",
-  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/lbw2575775618-dev/lbw2575775618-dev.github.io/main/mfbx/mfbx_v1.10.0.exe",
-  "sha256": "ed6eed8b5fc7c85303d64c25e9ca8578e7e3b1fb053b5182f8675173f6814060",
-  "size": 76661723
+  "version": "1.12.0",
+  "published_at": "2026-12-29T17:56:35+08:00",
+  "notes": "v1.12.0：任务列表增量刷新与预览防过期，多片学习支持参考片续传，曲库新增别名/部分检索与按强音选段。",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/lbw2575775618-dev/lbw2575775618-dev.github.io/main/mfbx/mfbx_v1.12.0.exe",
+  "sha256": "265531ff8e2b1565066d7e3bb18b5ad09fb9d13df143225786477a86574e9f85",
+  "size": 76717948
 }
