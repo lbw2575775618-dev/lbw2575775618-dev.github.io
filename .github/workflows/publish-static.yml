@@ -23,19 +23,19 @@ jobs:
         run: |
           mkdir -p mfbx
           curl -fL --retry 3 --retry-delay 5 --max-time 600 \
-            -o mfbx/mfbx_v1.10.0.exe \
-            "https://aka.doubaocdn.com/s/7YlYioTXYe"
-          echo "ed6eed8b5fc7c85303d64c25e9ca8578e7e3b1fb053b5182f8675173f6814060  mfbx/mfbx_v1.10.0.exe" | sha256sum -c -
+            -o mfbx/mfbx_v1.12.0.exe \
+            "https://aka.doubaocdn.com/s/OTezMRiyyV"
+          echo "265531ff8e2b1565066d7e3bb18b5ad09fb9d13df143225786477a86574e9f85  mfbx/mfbx_v1.12.0.exe" | sha256sum -c -
 
       - name: Commit exe if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add mfbx/mfbx_v1.10.0.exe
+          git add mfbx/mfbx_v1.12.0.exe
           if git diff --cached --quiet; then
             echo "exe unchanged"
           else
-            git commit -m "发布美发素材投递箱 v1.10.0 静态更新包"
+            git commit -m "发布美发素材投递箱 v1.12.0 静态更新包"
             git push
           fi
 
